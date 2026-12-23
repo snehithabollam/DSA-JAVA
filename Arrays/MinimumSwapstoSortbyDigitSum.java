@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-class Solution {
+class MinimumSwapstoSortbyDigitSum {
 
     // Calculate the sum of digits of a number.
     private int digitSum(int num) {

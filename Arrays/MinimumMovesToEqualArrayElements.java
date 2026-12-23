@@ -1,5 +1,5 @@
 
-class Solution {
+class MinimumMovesToEqualArrayElements {
     public int MinimumMovesToEqualArrayElements(int[] nums) {
         int min = nums[0];
         int sum = 0;

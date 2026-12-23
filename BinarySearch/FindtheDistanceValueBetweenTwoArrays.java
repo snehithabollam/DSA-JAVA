@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-class Solution {
+class FindtheDistanceValueBetweenTwoArrays {
     public int findTheDistanceValue(int[] arr1, int[] arr2, int d) {
 
         Arrays.sort(arr2);

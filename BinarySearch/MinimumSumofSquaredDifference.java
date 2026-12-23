@@ -11,7 +11,7 @@
  * D = maximum absolute difference between corresponding elements
  */
 
-class Solution {
+class MinimumSumofSquaredDifference {
     public long minSumSquareDiff(int[] nums1, int[] nums2, int k1, int k2) {
 
         long k = (long) k1 + k2;

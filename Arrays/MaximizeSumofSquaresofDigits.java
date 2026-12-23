@@ -1,4 +1,4 @@
-class Solution {
+class MaximizeSumofSquaresofDigits {
     public String maxSumOfSquares(int num, int sum) {
         // If sum exceeds the maximum possible digit sum, no valid number exists.
         if (sum > 9 * num || sum == 0) {

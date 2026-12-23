@@ -17,7 +17,7 @@
  * m = length of str2
  */
 
-class Solution {
+class ShortestCommonSupersequence {
 
     int[][] dp;
 

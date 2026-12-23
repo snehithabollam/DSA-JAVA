@@ -32,7 +32,7 @@
  * n = length of word2
  */
 
-class Solution {
+class Editdistance {
 
     public int minDistance(String word1, String word2) {
 

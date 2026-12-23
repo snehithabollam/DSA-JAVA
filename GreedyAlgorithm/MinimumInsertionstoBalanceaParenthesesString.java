@@ -6,7 +6,7 @@
  * Space Complexity: O(1)
  */
 
-class Solution {
+class MinimumInsertionstoBalanceaParenthesesString {
     public int minInsertions(String s) {
 
         int insertions = 0;

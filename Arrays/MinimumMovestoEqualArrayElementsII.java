@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-class Solution {
+class MinimumMovestoEqualArrayElementsII {
     public int minMoves2(int[] nums) {
         // Sort the array
         Arrays.sort(nums);

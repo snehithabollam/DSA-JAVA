@@ -1,4 +1,4 @@
-class Solution {
+class MinimumMovestoEqualArrayElementsIII {
     public int minMoves(int[] nums) {
         int max = Integer.MIN_VALUE;
         int sum = 0;

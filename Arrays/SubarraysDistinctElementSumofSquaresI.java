@@ -1,6 +1,6 @@
 import java.util.*;
 
-class Solution {
+class SubarraysDistinctElementSumofSquaresI {
     private static final int MOD = 1_000_000_007;
 
     public int sumCounts(List<Integer> nums) {

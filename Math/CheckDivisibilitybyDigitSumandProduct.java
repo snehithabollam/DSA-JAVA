@@ -1,4 +1,4 @@
-class Solution {
+class CheckDivisibilitybyDigitSumandProduct {
 
     public boolean checkDivisibility(int n) {
         int originalNumber = n;
